@@ -1,120 +1,73 @@
-# Lab 6 - Computer Vision as IoT Sensor
+# 📷 LAB 6: Computer Vision as IoT Sensor
 
-Lab này đưa camera/ảnh vào hệ thống AIoT như một cảm biến trực quan. Mục tiêu là chạy được live stream, chụp ảnh, ghi video, phát hiện chuyển động, xử lý ảnh cơ bản, ghi metadata, sinh event và quan sát trên dashboard HTML.
+## 1. Giới thiệu & Mục tiêu
 
-## 1. Cấu trúc project
+Lab 6 đưa camera và hình ảnh vào hệ thống AIoT dưới vai trò là một **Cảm biến trực quan (Visual Sensor)**. Thay vì chỉ nhận các thông số nhiệt độ/độ ẩm thông thường, hệ thống giờ đây có năng lực "nhìn" và trích xuất dữ liệu từ môi trường xung quanh.
+
+**Mục tiêu của hệ thống:**
+* Xử lý luồng hình ảnh trực tiếp (Live stream).
+* Chụp ảnh tự động (Snapshot) và ghi hình (Video recording).
+* Phát hiện chuyển động (Motion detection).
+* Thực hiện tiền xử lý ảnh cơ bản (Image preprocessing).
+* Trích xuất và ghi nhận siêu dữ liệu (Metadata logging).
+* Sinh các sự kiện cảnh báo (Event generation) từ dữ liệu hình ảnh.
+* Giám sát toàn bộ luồng trực quan thông qua Web Dashboard (HTML).
+
+---
+
+## 2. Cấu trúc Mã nguồn (Directory Tree)
+
+Hệ thống được thiết kế tối giản nhưng bao quát toàn bộ pipeline xử lý thị giác máy tính:
 
 ```text
-lab6_cv_as_iot_sensor/
-├─ app.py                         # Backend FastAPI: stream, snapshot, video, motion, preprocess, metadata, event
-├─ index.html                     # Dashboard web
-├─ run_lab6_demo.py               # Chạy thử nhanh không cần camera thật
-├─ requirements.txt               # Thư viện cần cài
-├─ data/
-│  ├─ raw_images/                 # Ảnh gốc
-│  ├─ processed_images/           # Ảnh xử lý 4 bước
-│  └─ videos/                     # Video ngắn
-├─ outputs/
-│  ├─ image_metadata.csv          # Metadata ảnh
-│  └─ image_event_log.csv         # Event log
-└─ docs/
-   ├─ CAU_HOI_HIEU_BAN_CHAT.md
-   ├─ CHECKLIST_NOP_BAI.md
-   ├─ HUONG_DAN_CHAY_VA_QUAN_SAT.md
-   ├─ PHAN_TICH_CODE_LAB6.md
-   └─ RUBRIC_LAB6.md
-```
+lab6_cv_iot_sensor/
+├── app.py              # Backend FastAPI: Quản lý stream, snapshot, video, phát hiện chuyển động, tiền xử lý, metadata và event.
+├── index.html          # Giao diện Web Dashboard: Hiển thị stream, upload ảnh, và bảng giám sát metadata/event.
+├── run_lab6_demo.py    # Kịch bản chạy thử nghiệm nhanh: Giả lập môi trường mà không cần kết nối phần cứng camera thật.
+└── requirements.txt    # Danh sách các thư viện phụ thuộc.
+3. Hướng dẫn Khởi chạy (Quick Start)
+Thực hiện các lệnh sau trên terminal để khởi tạo môi trường và chạy dự án:
 
-## 2. Cài môi trường
+Bước 1: Khởi tạo và kích hoạt môi trường ảo
 
-### Windows PowerShell
-
-```powershell
-cd lab6_cv_as_iot_sensor
+Bash
 python -m venv .venv
-.\.venv\Scripts\activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
 
-Nếu PowerShell báo lỗi `running scripts is disabled`, chạy tạm thời:
+# Đối với Windows:
+.venv\Scripts\activate
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\activate
-```
-
-### macOS / Linux / WSL
-
-```bash
-cd lab6_cv_as_iot_sensor
-python3 -m venv .venv
+# Đối với macOS/Linux/WSL:
 source .venv/bin/activate
-python -m pip install --upgrade pip
+Bước 2: Cài đặt thư viện
+
+Bash
 pip install -r requirements.txt
-```
+Bước 3: Chạy script mô phỏng camera và khởi động Server
 
-## 3. Chạy thử không cần camera
-
-```bash
+Bash
 python run_lab6_demo.py
-```
-
-Kết quả đúng cần thấy:
-
-```text
-LOCAL_PIPELINE_TEST_PASS
-```
-
-Sau đó kiểm tra:
-
-```text
-RUN_TEST_LOG.txt
-data/raw_images/
-data/processed_images/
-data/videos/
-outputs/image_metadata.csv
-outputs/image_event_log.csv
-```
-
-## 4. Chạy dashboard
-
-```bash
 uvicorn app:app --reload --host 0.0.0.0 --port 8000
-```
+Bước 4: Truy cập Giao diện Giám sát
+Mở trình duyệt web và truy cập vào các đường dẫn sau:
 
-Mở trình duyệt:
+Dashboard Giám sát: http://127.0.0.1:8000/
 
-```text
-http://127.0.0.1:8000/
-```
+Tài liệu API (Swagger UI): http://127.0.0.1:8000/docs
 
-Có thể mở tài liệu API:
+4. Dữ liệu Đầu ra & Giám sát (Outputs to Observe)
+Sau khi hệ thống vận hành và bạn tương tác trên Dashboard (upload ảnh, bật/tắt luồng live stream), hãy kiểm tra không gian làm việc. Các thư mục và tệp sau sẽ tự động được sinh ra để lưu vết hệ thống:
 
-```text
-http://127.0.0.1:8000/docs
-```
+📂 Lưu trữ hình ảnh & video
+data/raw_images/: Lưu trữ các ảnh gốc thu thập từ thao tác upload, snapshot hoặc trigger từ chuyển động.
 
-## 5. Cách thao tác trên dashboard
+data/processed_images/: Lưu trữ các hình ảnh đã qua tổng hợp 4 bước tiền xử lý (grayscale, blur, v.v.).
 
-1. Nhập `0` ở ô `Camera source` nếu dùng camera laptop.
-2. Bấm **Bật stream** để xem live camera.
-3. Bấm **Chụp snapshot** để lưu ảnh gốc và ảnh xử lý.
-4. Bấm **Ghi video 5s** để tạo video trong `data/videos/`.
-5. Bấm **Phát hiện chuyển động và chụp ảnh** để tạo event motion.
-6. Có thể dùng **Upload ảnh có sẵn** nếu không dùng camera.
-7. Quan sát bảng metadata và event log trên dashboard.
+data/videos/: Chứa các đoạn video clip ngắn được ghi lại từ phần cứng camera hoặc luồng stream mô phỏng.
 
-Nếu không có camera, chương trình tự dùng **SIMULATED CAMERA STREAM**, nên bài lab vẫn chạy được.
+📄 Nhật ký Hệ thống (Logs)
+outputs/image_metadata.csv: Bảng lưu trữ siêu dữ liệu của hình ảnh (kích thước, định dạng, dung lượng, thời gian tạo).
 
-## 6. Sản phẩm nộp bài
+outputs/image_event_log.csv: Bảng lưu vết các sự kiện (events) được sinh ra từ việc phân tích hình ảnh/camera (ví dụ: phát hiện có chuyển động).
 
-- Ảnh chụp dashboard tại `http://127.0.0.1:8000/`.
-- Ảnh chụp live stream hoặc stream mô phỏng.
-- Ảnh chụp snapshot/upload ảnh và ảnh xử lý bốn bước.
-- File `outputs/image_metadata.csv`.
-- File `outputs/image_event_log.csv`.
-- Ít nhất một ảnh trong `data/raw_images/`.
-- Ít nhất một ảnh trong `data/processed_images/`.
-- Video ngắn trong `data/videos/` nếu chức năng ghi video chạy được.
-- Báo cáo ngắn trong `docs/CAU_HOI_HIEU_BAN_CHAT.md`.
+🌐 Dashboard Trực quan
+Truy cập http://127.0.0.1:8000/ để quan sát toàn cảnh: Live stream, đối chiếu ảnh gốc - ảnh xử lý, và theo dõi trực tiếp bảng sự kiện/metadata được cập nhật liên tục.
