@@ -1,0 +1,5 @@
+LOCAL_PIPELINE_TEST_PASS
+{"image_id": "img_bb0bbd1088", "event": "IMAGE_PROCESSED"}
+{"image_id": "img_df23deee84", "event": "IMAGE_PROCESSED"}
+{"video_id": "vid_c337553c39", "frames": 10}
+{"motion_image_id": "img_bc4fe92dc6", "motion_event": "MOTION_DETECTED"}

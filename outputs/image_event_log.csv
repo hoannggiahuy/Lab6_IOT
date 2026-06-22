@@ -1,0 +1,50 @@
+event_id,image_id,timestamp,event_type,score,severity,explanation,action_hint
+evt_c04e39d2e4,img_2d74745232,2026-06-09T07:36:26,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_b10eaf016d,img_e35d0bf94d,2026-06-09T07:36:26,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_7eb5db1e9e,vid_57a5cb6ca5,2026-06-09T07:36:28,VIDEO_RECORDED,10,NORMAL,Recorded a short video clip with 10 frames.,Use the video clip for later review or image analysis.
+evt_e566869fba,img_494650f8dd,2026-06-09T07:36:29,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_68a81b101c,img_494650f8dd,2026-06-09T07:36:29,MOTION_DETECTED,1162.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_9033579dc0,img_51aa7ff12c,2026-06-10T00:51:28,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_017ff137a1,img_16b295a63c,2026-06-10T00:51:28,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_db1c9df31b,vid_ab4fa986d9,2026-06-10T00:51:29,VIDEO_RECORDED,8,NORMAL,Recorded a short video clip with 8 frames.,Use the video clip for later review or image analysis.
+evt_98612be09a,img_7243c05086,2026-06-10T00:51:30,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_454678c222,img_7243c05086,2026-06-10T00:51:30,MOTION_DETECTED,1162.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_fc28836689,img_8bc504422d,2026-06-10T00:51:45,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_735a9e727c,vid_bbbb270104,2026-06-10T00:51:47,VIDEO_RECORDED,10,NORMAL,Recorded a short video clip with 10 frames.,Use the video clip for later review or image analysis.
+evt_a1c4c30dbc,img_18725f65f6,2026-06-10T00:51:48,IMAGE_PROCESSED,233.55,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_0bebb165bb,img_18725f65f6,2026-06-10T00:51:48,MOTION_DETECTED,1162.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_e59d5f711b,img_9b107c8436,2026-06-10T08:37:39,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_27d1643222,img_683601fd86,2026-06-10T08:37:39,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_99e61da06b,vid_4475e426cd,2026-06-10T08:37:40,VIDEO_RECORDED,10,NORMAL,Recorded a short video clip with 10 frames.,Use the video clip for later review or image analysis.
+evt_7b57f3e410,img_86b5a38b24,2026-06-10T08:37:41,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_c5736e855d,img_86b5a38b24,2026-06-10T08:37:41,MOTION_DETECTED,1162.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_71c3138bb2,img_c91f034ee7,2026-06-10T09:17:54,IMAGE_PROCESSED,123.37,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_2642bb7986,img_10cc8cba67,2026-06-10T09:18:42,IMAGE_PROCESSED,98.92,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_56777af921,img_10cc8cba67,2026-06-10T09:18:42,MOTION_DETECTED,20902.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_cdc49e06fb,img_9e2fbd26b5,2026-06-10T09:19:21,IMAGE_PROCESSED,136.41,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_52886d8585,img_9e2fbd26b5,2026-06-10T09:19:21,MOTION_DETECTED,16258.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_8080a5c612,img_ed7d46fb3d,2026-06-10T09:19:50,IMAGE_PROCESSED,127.1,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_144b017354,img_ed7d46fb3d,2026-06-10T09:19:50,MOTION_DETECTED,14455.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_aedea0ba65,img_95fcb9e8aa,2026-06-10T09:21:36,IMAGE_PROCESSED,132.37,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_59acf2c2ad,img_95fcb9e8aa,2026-06-10T09:21:36,MOTION_DETECTED,12674.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_0b51989544,img_bb0bbd1088,2026-06-10T09:29:44,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_e495b49e65,img_df23deee84,2026-06-10T09:29:44,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_418e6a31c5,vid_c337553c39,2026-06-10T09:29:45,VIDEO_RECORDED,10,NORMAL,Recorded a short video clip with 10 frames.,Use the video clip for later review or image analysis.
+evt_72fd34ae6a,img_bc4fe92dc6,2026-06-10T09:29:46,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_21c23c15d0,img_bc4fe92dc6,2026-06-10T09:29:46,MOTION_DETECTED,1162.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_10d0bbd8a0,img_c276aa57c4,2026-06-10T09:30:18,IMAGE_PROCESSED,108.81,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_d7f4669580,img_fa7da30016,2026-06-10T09:30:30,IMAGE_PROCESSED,110.0,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_fbf967f19d,img_fa7da30016,2026-06-10T09:30:30,MOTION_DETECTED,10166.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_3dfa1887e1,img_8f39cc80c6,2026-06-10T10:20:09,IMAGE_PROCESSED,115.07,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_8a15a737f6,img_8f39cc80c6,2026-06-10T10:20:09,MOTION_DETECTED,8591.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_76fe395e0d,img_f793b7c2bf,2026-06-10T10:20:18,IMAGE_PROCESSED,123.99,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_d35440cf1c,img_f793b7c2bf,2026-06-10T10:20:18,MOTION_DETECTED,12296.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_7e1b672963,img_af0ee7551d,2026-06-10T10:20:27,IMAGE_PROCESSED,133.04,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_72524bafe3,img_af0ee7551d,2026-06-10T10:20:27,MOTION_DETECTED,15601.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_e05e4dfb06,img_4c4e4e26a3,2026-06-10T10:20:29,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_8babe8d54e,img_4c4e4e26a3,2026-06-10T10:20:29,MOTION_DETECTED,66283.5,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_82c5634aeb,img_e743090fcf,2026-06-10T10:20:29,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_296f811448,img_e743090fcf,2026-06-10T10:20:29,MOTION_DETECTED,76241.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_a26e2f7fd5,img_af6c57ff58,2026-06-10T10:20:29,IMAGE_PROCESSED,233.51,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.
+evt_bf5a93290c,img_af6c57ff58,2026-06-10T10:20:30,MOTION_DETECTED,76241.0,WARNING,Frame difference exceeded threshold.,Review captured image and keep the event in the dashboard.
+evt_efb06eb085,img_ec0e2ed357,2026-06-10T10:20:44,IMAGE_PROCESSED,118.93,NORMAL,"Image was received, saved, preprocessed, and registered as visual data.",Continue monitoring or pass the image to Lab 7 object detection.

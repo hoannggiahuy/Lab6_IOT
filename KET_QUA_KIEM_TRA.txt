@@ -1,0 +1,18 @@
+Đã kiểm tra project Lab 6.
+
+Kết quả chính:
+- app.py có backend FastAPI.
+- index.html có dashboard thao tác stream, snapshot, video, motion capture và upload ảnh.
+- run_lab6_demo.py chạy được không cần camera thật.
+- RUN_TEST_LOG.txt có LOCAL_PIPELINE_TEST_PASS.
+- outputs/image_metadata.csv đã có dữ liệu metadata.
+- outputs/image_event_log.csv đã có dữ liệu event.
+- data/raw_images có ảnh gốc.
+- data/processed_images có ảnh xử lý bốn bước.
+- data/videos có video ngắn.
+
+Lệnh chạy dashboard:
+uvicorn app:app --reload --host 0.0.0.0 --port 8000
+
+Mở trình duyệt:
+http://127.0.0.1:8000/
